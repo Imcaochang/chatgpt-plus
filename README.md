@@ -114,7 +114,7 @@ flowchart LR
 - 虚拟卡卡段被拉黑，甚至平台停服；
 - 贪便宜用了低价渠道，充值后没几天掉会员。
 
-[https://github.com/user-attachments/assets/55e4e45e-cc60-4a0b-9f00-9b1562ecc42f]
+![银行卡付款被拒绝的页面示例](https://github.com/user-attachments/assets/55e4e45e-cc60-4a0b-9f00-9b1562ecc42f)
 
 > 重要提醒：同一张卡在官网连续付款失败时，**不要反复点击重试**，很容易叠加账号风控。建议暂停一下，直接换更稳的支付路径（如走 [木豹 AI](https://mubaoai.com/?ch=github) 自助开通）。
 
@@ -129,7 +129,7 @@ flowchart LR
 - **Apple ID（iPhone / iPad）**：需要美区或其他支持地区的 Apple ID，通过正规礼品卡充值余额后在 App 内订阅。优点是正规，但近期美区 iOS 礼品卡渠道面临停售/收紧风险，且外区账号维护有一定门槛。
 - **Google Play（安卓）**：需要美区 Google 账号与全程美国节点，优势是可以尝试绑定国内招行、工行、建行等 Visa / Mastercard 双币卡。但部分国产机型安装谷歌框架较麻烦，且网络环境不稳容易触发谷歌账号风控。
 
-[https://github.com/user-attachments/assets/77542b21-2475-471b-8c70-9fedd231]
+![Google Play 订阅相关页面示例](https://github.com/user-attachments/assets/77542b21-2475-471b-8c70-41049fedd231)
 
 ### 方式三：虚拟信用卡（VCC）
 
