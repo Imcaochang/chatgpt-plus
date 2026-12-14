@@ -1,4 +1,4 @@
-# 2026 年 ChatGPT Plus / Pro 充值与续费指南：国内怎么稳定开通、选档及排查
+# 2026 年 12 月 ChatGPT Plus / Pro 充值与续费指南（GPT-6.3 / Codex 实测可用）
 
 没有海外信用卡时，国内用户开通或续费 ChatGPT Plus / Pro 主要有四条合规或常见路径：**真实海外信用卡直付（最稳）**、**Google Play 美区绑国内双币卡**、**Apple 美区账户余额内购**，以及**支持微信/支付宝/对公转账的第三方自助或人工开通服务**。不同路径在门槛、稳定性和报销凭证上差异很大，选对方式比反复试卡更重要。
 
@@ -9,7 +9,7 @@
 | 你现在的问题 | 直接看对应专题 | 核心解决什么 |
 | --- | --- | --- |
 | **怎么充值、哪种方式最适合我？** | [ChatGPT 充值方式、礼品卡与报错排查指南](./chatgpt-recharge-guide.md) | 对比海外卡、Google Play、Apple 余额、OpenAI 官方礼品卡与第三方渠道，附 `Card declined` 排查 |
-| **Pro 100 / 200 / 500 怎么选？iPhone 怎么升级？** | [ChatGPT Pro 价格与选档指南](./docs/chatgpt-pro-pricing.md) | 用月账单算清 Plus 与 Pro 差价，核对 GPT-6 / Sol 超高速权益与 iPhone 升档步骤 |
+| **Pro 100 / 200 / 500 怎么选？iPhone 怎么升级？** | [ChatGPT Pro 价格与选档指南](./docs/chatgpt-pro-pricing.md) | 用月账单算清 Plus 与 Pro 差价，核对 GPT-6.3 Astra、超高速模式、月度 API 赠金与 iPhone 升档步骤 |
 | **买了 Plus 还要给 Codex 或 API 充钱吗？** | [Codex 用量、钱包与 API 计费区别](./docs/codex-credits-vs-api.md) | 分清订阅用量、弹性额度点数、Pro 月度 API 赠金与独立 API 账单 |
 | **已经扣款了，账号怎么还是 Free？** | [已扣款仍显示 Free 与重复扣费排查](./docs/chatgpt-paid-still-free.md) | 按扣款平台定位订单、iOS 恢复购买、避免跨平台重复扣费与各渠道退款入口 |
 | **公司报销去哪下载发票？能开国内普票吗？** | [ChatGPT 发票下载、改抬头与企业采购指南](./docs/chatgpt-invoice.md) | 网页 Invoice、商店收据与境内电子普票差异，附企业对公询价清单 |
