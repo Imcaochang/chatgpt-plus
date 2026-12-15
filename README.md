@@ -119,4 +119,4 @@ ChatGPT Plus 已包含基础 Codex 用量，但**不包含 OpenAI API 平台余�
 
 ---
 
-需要查看当前可开通的 Plus / Pro 套餐、团队版与 Codex 额度点数，可前往 [木豹 AI 套餐页](https://mubaoai.com/buy?ch=github)；已有订单或想提前了解操作流程，可查阅 [木豹图文开通说明](https://mubaoai.com/guide)。
+需要查看当前可开通的 Plus / Pro 套餐、团队版与 Codex 额度点数，可前往 [木豹 AI 套餐页](https://mubaoai.com/buy?ch=github)；已有订单或想提前了解操作流程，可查阅 [木豹图文开通说明](https://mubaoai.com/guide)；查看完整修订记录可访问 [GitHub 主仓库](https://github.com/Imcaochang/chatgpt-plus)。
