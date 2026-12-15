@@ -57,7 +57,7 @@ flowchart LR
 
 ## 没有海外卡，用微信 / 支付宝 / 对公怎么选套餐？（木豹 AI 实操说明）
 
-如果你没有真实海外信用卡、不想折腾外区应用商店，或公司团队需要**对公转账与国内电子普通发票**，可以直接在 [木豹 AI 套餐页](https://mubaoai.com/buy?ch=github) 查看当前开放的服务与实时报价（具体库存与人民币价格以页面实时展示为准）。
+**结论：个人日常首选 Plus 月卡（自助开通）或 3 个月季卡；项目冲刺临时缺代码额度优先补 Codex 额度点数而非直接升 Pro；企业报销优先走对公转账或申请公司抬头电子普票。** 当前开放服务与实时人民币报价以 [木豹 AI 套餐页](https://mubaoai.com/buy?ch=github) 展示为准。
 
 ### 常见场景怎么挑（对应官网实际货盘）
 
@@ -119,4 +119,4 @@ ChatGPT Plus 已包含基础 Codex 用量，但**不包含 OpenAI API 平台余�
 
 ---
 
-需要查看当前可开通的 Plus / Pro 套餐、团队版与 Codex 额度点数，可前往 [木豹 AI 套餐页](https://mubaoai.com/buy?ch=github)；已有订单或想提前了解操作流程，可查阅 [木豹图文开通说明](https://mubaoai.com/guide)；查看完整修订记录可访问 [GitHub 主仓库](https://github.com/Imcaochang/chatgpt-plus)。
+需要查看当前可开通的 Plus / Pro 套餐、团队版与 Codex 额度点数，可前往 [木豹 AI 套餐页](https://mubaoai.com/buy?ch=github)；已有订单或想提前了解操作流程，可查阅 [木豹图文开通说明](https://mubaoai.com/guide)；需要精简版微信/支付宝开通速览可访问 [Google Sites 速览页](https://sites.google.com/view/chatgpt-plus-alipay-2026)；查看完整修订记录可访问 [GitHub 主仓库](https://github.com/Imcaochang/chatgpt-plus)。
